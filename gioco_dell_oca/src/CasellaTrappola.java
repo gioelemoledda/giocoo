@@ -8,7 +8,7 @@ public class CasellaTrappola extends Casella {
 
     @Override
     public int applicaEffetto(int risultatoDado) {
-        System.out.println("  TRAPPOLA! Torni indietro di " + passiIndietro + " caselle.");
+        System.out.println("Sei caduto sulla casella TRAPPOLA...Torni indietro di " + passiIndietro + " caselle.");
         return passiIndietro;
     }
 
