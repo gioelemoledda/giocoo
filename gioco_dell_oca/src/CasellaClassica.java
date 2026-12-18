@@ -6,7 +6,7 @@ public class CasellaClassica extends Casella {
 
     @Override
     public int applicaEffetto(int risultatoDado) {
-        System.out.println("  Casella normale, non succede niente.");
+        System.out.println("  Casella normale, non è successo niente.");
         return 0;
     }
 }
