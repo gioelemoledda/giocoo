@@ -16,6 +16,7 @@ public class Dado implements Lanciabile {
 
     @Override
     public int lancia() {
+
         return random.nextInt(facce) + 1; // da 1 a facce
     }
 }
